@@ -1,0 +1,22 @@
+{
+  "name": "langchain",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "type": "module",
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@langchain/community": "^0.3.50",
+    "@langchain/core": "^0.3.69",
+    "@langchain/groq": "^0.2.3",
+    "@langchain/langgraph": "^0.4.3",
+    "dotenv": "^17.2.1",
+    "langchain": "^0.3.30",
+    "uuid": "^11.1.0",
+    "youtubei.js": "^15.0.1"
+  }
+}
